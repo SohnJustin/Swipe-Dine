@@ -39,8 +39,11 @@ const LikedScreen = () => {
         restaurants.push({
           ...data,
           id: doc.id,
-          latitude: data.latitude, // Ensure these names match database fields
-          longitude: data.longitude,
+          // Coordinates may be top-level (saved after the flatten fix in
+          // addLikedRestaurant) or nested under `coordinates` (likes saved
+          // before the fix). Accept both so old likes still open on the map.
+          latitude: data.latitude ?? data.coordinates?.latitude,
+          longitude: data.longitude ?? data.coordinates?.longitude,
         });
       });
       setLikedRestaurants(restaurants);

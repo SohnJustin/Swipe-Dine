@@ -1,10 +1,22 @@
+/**
+ * DISABLED LIVE PROVIDER — Yelp.
+ *
+ * This was the app's original restaurant source, but Yelp ended its free
+ * tier (now $229/month with only a 30-day evaluation trial), so calls from
+ * here fail and the deck stays empty. The app now uses
+ * src/components/restaurantProvider.js, which reads a bundled dataset of
+ * real restaurants and keeps these same function names/signatures.
+ *
+ * This file is kept intact (not deleted) so a live provider can plug back
+ * into the same interface later — e.g. Google Places — by implementing
+ * these three exports. Do not re-enable it without a paid Yelp key.
+ */
 import axios from "axios";
 import { YELP_API_KEY } from "@env";
 import { isOpenDuringSelectedTime } from "./restHours";
 
 const getRestaurantFromYelp = async (city) => {
   try {
-    console.log(`Using API Key: ${YELP_API_KEY}`); // Log the API key
     const yelpUrl = `https://api.yelp.com/v3/businesses/search?location=${city}`;
     const response = await axios.get(yelpUrl, {
       headers: {
