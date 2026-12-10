@@ -1,0 +1,3301 @@
+{
+  "source": "OpenStreetMap contributors (Overpass API)",
+  "license": "ODbL — https://www.openstreetmap.org/copyright",
+  "generated": "2026-12-10",
+  "photo_note": "image_url values are generic Unsplash food photos, used as ILLUSTRATIVE images only — they are not photos of the listed restaurants. The card labels them as illustrative. No ratings, review counts, or prices are included because OpenStreetMap does not provide them; the card shows cuisine, address, and hours instead.",
+  "cities": {
+    "Buena Park": [
+      {
+        "id": "osm-node-6030806506",
+        "name": "Odori Sushi",
+        "categories": [
+          {
+            "title": "Sushi"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "7855 La Palma Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8468989,
+          "longitude": -117.9961616
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 6,
+            "start": "1130",
+            "end": "2400"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2400"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5992550785",
+        "name": "Sunrise Café",
+        "categories": [
+          {
+            "title": "Diner"
+          },
+          {
+            "title": "Breakfast"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6068 Orangethorpe Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8580793,
+          "longitude": -118.0275164
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 2,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 3,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 4,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 5,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 6,
+            "start": "0700",
+            "end": "1500"
+          },
+          {
+            "day": 0,
+            "start": "0700",
+            "end": "1500"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2679551106",
+        "name": "El Camino Real",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "303 N Euclid Street"
+        },
+        "coordinates": {
+          "latitude": 33.87264,
+          "longitude": -117.9427214
+        },
+        "hours": [
+          {
+            "day": 3,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 0,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 1,
+            "start": "0730",
+            "end": "2100"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982049587",
+        "name": "Papa Pizza Pie",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1105 South Euclid Street"
+        },
+        "coordinates": {
+          "latitude": 33.86059,
+          "longitude": -117.942198
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 1,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1030",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1030",
+            "end": "2200"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982176485",
+        "name": "Larry's Pizza",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "926 W Orangethorpe Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8580469,
+          "longitude": -117.9411709
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2130"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-10005218842",
+        "name": "Niko Niko",
+        "categories": [
+          {
+            "title": "Sushi"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "12731 Towne Center Drive"
+        },
+        "coordinates": {
+          "latitude": 33.871627,
+          "longitude": -118.059474
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2200"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5992559885",
+        "name": "Country Cafe",
+        "categories": [
+          {
+            "title": "Diner"
+          },
+          {
+            "title": "Breakfast"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "4911 Lincoln Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8325539,
+          "longitude": -118.0471714
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 2,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 3,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 4,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 5,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 6,
+            "start": "0700",
+            "end": "1400"
+          },
+          {
+            "day": 0,
+            "start": "0700",
+            "end": "1400"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-6030806509",
+        "name": "Uncle Fung Borneo Eatery",
+        "categories": [
+          {
+            "title": "Restaurant"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "7855 La Palma Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.847162,
+          "longitude": -117.996167
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 6,
+            "start": "1130",
+            "end": "2030"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2030"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5439054327",
+        "name": "Islands",
+        "categories": [
+          {
+            "title": "Burger"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.8709355,
+          "longitude": -118.059464
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2230"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2230"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-9854325664",
+        "name": "Pieology Pizzeria",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.823133,
+          "longitude": -118.0289625
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 2,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 3,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 4,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 5,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "0930",
+            "end": "2300"
+          },
+          {
+            "day": 0,
+            "start": "0930",
+            "end": "2300"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982175608",
+        "name": "Bafang Dumpling",
+        "categories": [
+          {
+            "title": "Restaurant"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "9571 Valley View Street"
+        },
+        "coordinates": {
+          "latitude": 33.8226914,
+          "longitude": -118.0286934
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1000",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1000",
+            "end": "2200"
+          }
+        ],
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982230985",
+        "name": "Pizza Hut",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6832 Beach Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.8611313,
+          "longitude": -117.9978017
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-8702512674",
+        "name": "Pelicana Chicken",
+        "categories": [
+          {
+            "title": "Korean"
+          },
+          {
+            "title": "Chicken"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6930 Beach Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.8599472,
+          "longitude": -117.996641
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2318005965",
+        "name": "Mrs. Knott's Chicken Dinner Restaurant",
+        "categories": [
+          {
+            "title": "Chicken"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "8039 Beach Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.8429168,
+          "longitude": -117.9982539
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3275323790",
+        "name": "Asia Buffet",
+        "categories": [
+          {
+            "title": "Chinese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "8360 La Palma Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8439529,
+          "longitude": -117.9885887
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3721930253",
+        "name": "Full House",
+        "categories": [
+          {
+            "title": "Chinese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "901 Starbuck Street"
+        },
+        "coordinates": {
+          "latitude": 33.8792241,
+          "longitude": -117.9650186
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3887241836",
+        "name": "Tang",
+        "categories": [
+          {
+            "title": "Korean"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1937 West Malvern Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8783284,
+          "longitude": -117.9633539
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1233397783",
+        "name": "Molcasalsitas",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "307 South Brookhurst Road"
+        },
+        "coordinates": {
+          "latitude": 33.8662974,
+          "longitude": -117.9598594
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1235707511",
+        "name": "Salt N' Pepper",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1849 West Orangethorpe Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8594197,
+          "longitude": -117.9601169
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-9163741217",
+        "name": "Los Alazanes",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "Knott Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8173487,
+          "longitude": -118.0106771
+        },
+        "hours": null,
+        "city": "Buena Park",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      }
+    ],
+    "Fullerton": [
+      {
+        "id": "osm-node-2679551106",
+        "name": "El Camino Real",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "303 N Euclid Street"
+        },
+        "coordinates": {
+          "latitude": 33.87264,
+          "longitude": -117.9427214
+        },
+        "hours": [
+          {
+            "day": 3,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 0,
+            "start": "0730",
+            "end": "2100"
+          },
+          {
+            "day": 1,
+            "start": "0730",
+            "end": "2100"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2668083552",
+        "name": "Huntington Ramen & Sushi",
+        "categories": [
+          {
+            "title": "Sushi"
+          },
+          {
+            "title": "Sashimi"
+          },
+          {
+            "title": "Teriyaki"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1325 East Chapman Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8744727,
+          "longitude": -117.9036229
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1200",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1200",
+            "end": "2200"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982049587",
+        "name": "Papa Pizza Pie",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1105 South Euclid Street"
+        },
+        "coordinates": {
+          "latitude": 33.86059,
+          "longitude": -117.942198
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 1,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1030",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1030",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1030",
+            "end": "2200"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5982176485",
+        "name": "Larry's Pizza",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "926 W Orangethorpe Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8580469,
+          "longitude": -117.9411709
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2130"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2130"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3688767222",
+        "name": "Fratellino's Italian Restaurant",
+        "categories": [
+          {
+            "title": "Italian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "600 South Brea Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.9110441,
+          "longitude": -117.902243
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2100"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3144344798",
+        "name": "Phantom Ales",
+        "categories": [
+          {
+            "title": "Brewery"
+          },
+          {
+            "title": "Pub"
+          },
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1211 North Las Brisas Street"
+        },
+        "coordinates": {
+          "latitude": 33.8540325,
+          "longitude": -117.8667466
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "1900"
+          },
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "1900"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "1900"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "1900"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2300"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5734462811",
+        "name": "Wreckless",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "136 West Commonwealth Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8701873,
+          "longitude": -117.9258996
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5734462810",
+        "name": "Spice Social",
+        "categories": [
+          {
+            "title": "Indian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "138 West Commonwealth Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8701881,
+          "longitude": -117.9259759
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2639398604",
+        "name": "Pita Hot Mediterranean Grill",
+        "categories": [
+          {
+            "title": "Mediterranean"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1343 East Chapman Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.874343,
+          "longitude": -117.9030384
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3760720076",
+        "name": "La Palma Chicken Pie Shop",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "928 N Euclid Street"
+        },
+        "coordinates": {
+          "latitude": 33.8454024,
+          "longitude": -117.9413622
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2639921794",
+        "name": "CAVA",
+        "categories": [
+          {
+            "title": "Mediterranean"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "450 North State College Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.8738036,
+          "longitude": -117.889359
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1233397783",
+        "name": "Molcasalsitas",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "307 South Brookhurst Road"
+        },
+        "coordinates": {
+          "latitude": 33.8662974,
+          "longitude": -117.9598594
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1235707511",
+        "name": "Salt N' Pepper",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1849 West Orangethorpe Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8594197,
+          "longitude": -117.9601169
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3887241836",
+        "name": "Tang",
+        "categories": [
+          {
+            "title": "Korean"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1937 West Malvern Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.8783284,
+          "longitude": -117.9633539
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3721930253",
+        "name": "Full House",
+        "categories": [
+          {
+            "title": "Chinese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "901 Starbuck Street"
+        },
+        "coordinates": {
+          "latitude": 33.8792241,
+          "longitude": -117.9650186
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2685928423",
+        "name": "Desi Halal Pizza",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2720 Nutwood Avenue D"
+        },
+        "coordinates": {
+          "latitude": 33.8777841,
+          "longitude": -117.8819
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1566159661",
+        "name": "Fa-Sai Thai Cuisine",
+        "categories": [
+          {
+            "title": "Thai"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "880 W. Lincoln Ave"
+        },
+        "coordinates": {
+          "latitude": 33.832826,
+          "longitude": -117.924081
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-4812119743",
+        "name": "Orange Roll & Sushi",
+        "categories": [
+          {
+            "title": "Restaurant"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.8323347,
+          "longitude": -117.9131618
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2300"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2300"
+          }
+        ],
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-5923169141",
+        "name": "Soup Shop",
+        "categories": [
+          {
+            "title": "Vietnamese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "214 South State College Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.8395149,
+          "longitude": -117.88882
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1234340628",
+        "name": "Buffalo Wild Wings",
+        "categories": [
+          {
+            "title": "Wings"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "260 South Brea Boulevard"
+        },
+        "coordinates": {
+          "latitude": 33.9171725,
+          "longitude": -117.899566
+        },
+        "hours": null,
+        "city": "Fullerton",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      }
+    ],
+    "Irvine": [
+      {
+        "id": "osm-node-994014094",
+        "name": "Sgt. Pepperoni's Pizza Store",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "4533 Campus Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6498198,
+          "longitude": -117.8320399
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2200"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-4402775200",
+        "name": "Manpuku Tokyo BBQ Dining",
+        "categories": [
+          {
+            "title": "Japanese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "891 Baker Street"
+        },
+        "coordinates": {
+          "latitude": 33.6798565,
+          "longitude": -117.893554
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 5,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "1700",
+            "end": "0000"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3513479974",
+        "name": "Blaze Pizza",
+        "categories": [
+          {
+            "title": "Pizza"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.6498111,
+          "longitude": -117.8391137
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2200"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-362649604",
+        "name": "Memphis Cafe",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.6768659,
+          "longitude": -117.8866385
+        },
+        "hours": [
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "2100"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "2100"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3298710123",
+        "name": "Karl Strauss Brewing Company",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.6895193,
+          "longitude": -117.8957235
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "1130",
+            "end": "2300"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2300"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3134653403",
+        "name": "Krave Asian Fusion Restaurant",
+        "categories": [
+          {
+            "title": "Asian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2819 Main Street"
+        },
+        "coordinates": {
+          "latitude": 33.6806927,
+          "longitude": -117.8379123
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1566545265",
+        "name": "Pei Wei",
+        "categories": [
+          {
+            "title": "Asian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2695 Barranca Parkway"
+        },
+        "coordinates": {
+          "latitude": 33.6955378,
+          "longitude": -117.8278073
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1707196891",
+        "name": "Stonefire Grill",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "3966 Barranca Parkway"
+        },
+        "coordinates": {
+          "latitude": 33.6855462,
+          "longitude": -117.8113366
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1149612734",
+        "name": "Luna Rosa",
+        "categories": [
+          {
+            "title": "Italian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2449 Park Avenue"
+        },
+        "coordinates": {
+          "latitude": 33.6973073,
+          "longitude": -117.828805
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-331299119",
+        "name": "Ruth's Chris Steak House",
+        "categories": [
+          {
+            "title": "American"
+          },
+          {
+            "title": "Steak_house"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2961 Michelson Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6716654,
+          "longitude": -117.8455678
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-635507696",
+        "name": "Chef Chuan",
+        "categories": [
+          {
+            "title": "Chinese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2636 Dupont Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6690142,
+          "longitude": -117.852075
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3513479969",
+        "name": "Fast Hotpot",
+        "categories": [
+          {
+            "title": "Chinese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "4187 Campus Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6507461,
+          "longitude": -117.8387898
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-2854026544",
+        "name": "I Heart Pancakes",
+        "categories": [
+          {
+            "title": "Breakfast"
+          },
+          {
+            "title": "American"
+          },
+          {
+            "title": "Pancake"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "4517 Campus Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6494299,
+          "longitude": -117.8324009
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3513479972",
+        "name": "Luna Grill",
+        "categories": [
+          {
+            "title": "Restaurant"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.6505518,
+          "longitude": -117.8390659
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2030"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2030"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2030"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2030"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2030"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1055934498",
+        "name": "Taiko Sushi Japanese Restaurant Irvine",
+        "categories": [
+          {
+            "title": "Sushi"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "14775 Jeffrey Road"
+        },
+        "coordinates": {
+          "latitude": 33.6885854,
+          "longitude": -117.7714855
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3583788679",
+        "name": "Tacos & Co.",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6620 Irvine Center Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6689102,
+          "longitude": -117.765082
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3583788682",
+        "name": "HiroNori Craft Ramen",
+        "categories": [
+          {
+            "title": "Noodle"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6626 Irvine Center Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6687245,
+          "longitude": -117.7649154
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3583788685",
+        "name": "SAJJ Mediterranean",
+        "categories": [
+          {
+            "title": "Mediterranean"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6636 Irvine Center Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6685679,
+          "longitude": -117.764595
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3583788686",
+        "name": "Hi House",
+        "categories": [
+          {
+            "title": "Noodle"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "6638 Irvine Center Drive"
+        },
+        "coordinates": {
+          "latitude": 33.6685253,
+          "longitude": -117.764535
+        },
+        "hours": null,
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-3195181710",
+        "name": "Playground",
+        "categories": [
+          {
+            "title": "Restaurant"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": ""
+        },
+        "coordinates": {
+          "latitude": 33.7478528,
+          "longitude": -117.8657467
+        },
+        "hours": [
+          {
+            "day": 2,
+            "start": "1700",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1700",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1700",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1700",
+            "end": "2400"
+          },
+          {
+            "day": 6,
+            "start": "1700",
+            "end": "2400"
+          }
+        ],
+        "city": "Irvine",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      }
+    ],
+    "Los Angeles": [
+      {
+        "id": "osm-node-470890156",
+        "name": "Daikokuya",
+        "categories": [
+          {
+            "title": "Japanese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "327 East 1st Street"
+        },
+        "coordinates": {
+          "latitude": 34.0499714,
+          "longitude": -118.2400831
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2400"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2400"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-1214166696",
+        "name": "Wurstküche",
+        "categories": [
+          {
+            "title": "German"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "800 E. 3rd"
+        },
+        "coordinates": {
+          "latitude": 34.0455378,
+          "longitude": -118.2360081
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "0000"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "0100"
+          },
+          {
+            "day": 6,
+            "start": "1130",
+            "end": "0100"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-470872073",
+        "name": "Philippe The Original",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1001 North Alameda Street"
+        },
+        "coordinates": {
+          "latitude": 34.0596738,
+          "longitude": -118.236941
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "0600",
+            "end": "2200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-470881995",
+        "name": "Bottega Louie",
+        "categories": [
+          {
+            "title": "Italian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "700 South Grand Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.047039,
+          "longitude": -118.256567
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "2300"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-470895665",
+        "name": "Yard House",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "800 West Olympic Boulevard"
+        },
+        "coordinates": {
+          "latitude": 34.0449843,
+          "longitude": -118.265798
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2400"
+          },
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2400"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2400"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2400"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2400"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902323210",
+        "name": "Desert Rose",
+        "categories": [
+          {
+            "title": "Mediterranean"
+          },
+          {
+            "title": "Drinks"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1700 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1019655,
+          "longitude": -118.2870677
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "1800"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "1800"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "1800"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "1800"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "1800"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-914084508",
+        "name": "Green Leaves Vegan",
+        "categories": [
+          {
+            "title": "Thai"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1769 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1033686,
+          "longitude": -118.2875896
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2100"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322531",
+        "name": "Thai Restaurant",
+        "categories": [
+          {
+            "title": "Thai"
+          },
+          {
+            "title": "Noodle"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1806 1/2 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1038999,
+          "longitude": -118.2872188
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2245"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322525",
+        "name": "Chi Dynasty",
+        "categories": [
+          {
+            "title": "Chinese"
+          },
+          {
+            "title": "Asian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1813 Russell Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1040977,
+          "longitude": -118.2877982
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 2,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 3,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "0600",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "0600",
+            "end": "2200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322524",
+        "name": "Simply Thai",
+        "categories": [
+          {
+            "title": "Asian"
+          },
+          {
+            "title": "Thai"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1850 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1046906,
+          "longitude": -118.2872591
+        },
+        "hours": [
+          {
+            "day": 2,
+            "start": "1200",
+            "end": "1500"
+          },
+          {
+            "day": 3,
+            "start": "1200",
+            "end": "1500"
+          },
+          {
+            "day": 4,
+            "start": "1200",
+            "end": "1500"
+          },
+          {
+            "day": 2,
+            "start": "1700",
+            "end": "2145"
+          },
+          {
+            "day": 3,
+            "start": "1700",
+            "end": "2145"
+          },
+          {
+            "day": 4,
+            "start": "1700",
+            "end": "2145"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2245"
+          },
+          {
+            "day": 6,
+            "start": "1700",
+            "end": "2245"
+          },
+          {
+            "day": 0,
+            "start": "1700",
+            "end": "2200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322517",
+        "name": "Pattaya Bai Thai Restaurant",
+        "categories": [
+          {
+            "title": "Thai"
+          },
+          {
+            "title": "Asian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1727 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1026007,
+          "longitude": -118.2920843
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "0200"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "0000"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322535",
+        "name": "Pho VT",
+        "categories": [
+          {
+            "title": "Vietnamese"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1906 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1057366,
+          "longitude": -118.287138
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "1530"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "1530"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "1530"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "1530"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "1530"
+          },
+          {
+            "day": 1,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 6,
+            "start": "1130",
+            "end": "2200"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-911489256",
+        "name": "The Dresden Restaurant & Lounge",
+        "categories": [
+          {
+            "title": "Steak"
+          },
+          {
+            "title": "Seafood"
+          },
+          {
+            "title": "Pasta"
+          },
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1760 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.103174,
+          "longitude": -118.2916325
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "1700",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "1700",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "1700",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "1700",
+            "end": "0200"
+          },
+          {
+            "day": 5,
+            "start": "1700",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "1700",
+            "end": "0200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322543",
+        "name": "Figaro Bistrot",
+        "categories": [
+          {
+            "title": "French"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1802 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1038134,
+          "longitude": -118.2916166
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "0830",
+            "end": "2230"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "2230"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "2230"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "2230"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "2230"
+          },
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "2300"
+          },
+          {
+            "day": 6,
+            "start": "0830",
+            "end": "2300"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322530",
+        "name": "Alcove Cafe & Bakery",
+        "categories": [
+          {
+            "title": "American"
+          },
+          {
+            "title": "Coffee"
+          },
+          {
+            "title": "Bakery"
+          },
+          {
+            "title": "Drinks"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1929 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1062341,
+          "longitude": -118.2877096
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0600",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0600",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0600",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0600",
+            "end": "0100"
+          },
+          {
+            "day": 5,
+            "start": "0600",
+            "end": "0100"
+          },
+          {
+            "day": 6,
+            "start": "0600",
+            "end": "0100"
+          },
+          {
+            "day": 0,
+            "start": "0600",
+            "end": "0000"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322538",
+        "name": "Fred 62",
+        "categories": [
+          {
+            "title": "American"
+          },
+          {
+            "title": "Diner"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1850 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1046247,
+          "longitude": -118.291645
+        },
+        "hours": [
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "2400"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "2400"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-911489245",
+        "name": "Palermo Italian Restaurant",
+        "categories": [
+          {
+            "title": "Italian"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1858 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1048398,
+          "longitude": -118.2916334
+        },
+        "hours": [
+          {
+            "day": 3,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 4,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 5,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "1100",
+            "end": "2100"
+          },
+          {
+            "day": 0,
+            "start": "1100",
+            "end": "2100"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-911479201",
+        "name": "Trattoria Farfalla",
+        "categories": [
+          {
+            "title": "Italian"
+          },
+          {
+            "title": "Wine"
+          },
+          {
+            "title": "Pizza"
+          },
+          {
+            "title": "Pasta"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1978 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1075639,
+          "longitude": -118.2872775
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "1130",
+            "end": "1430"
+          },
+          {
+            "day": 2,
+            "start": "1130",
+            "end": "1430"
+          },
+          {
+            "day": 3,
+            "start": "1130",
+            "end": "1430"
+          },
+          {
+            "day": 4,
+            "start": "1130",
+            "end": "1430"
+          },
+          {
+            "day": 1,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 2,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "1630",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1130",
+            "end": "1430"
+          },
+          {
+            "day": 5,
+            "start": "1630",
+            "end": "2230"
+          },
+          {
+            "day": 6,
+            "start": "1630",
+            "end": "2230"
+          },
+          {
+            "day": 0,
+            "start": "1630",
+            "end": "2200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-914089911",
+        "name": "House of Pies",
+        "categories": [
+          {
+            "title": "American"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "1869 North Vermont Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1050787,
+          "longitude": -118.2920313
+        },
+        "hours": [
+          {
+            "day": 1,
+            "start": "0630",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "0630",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "0630",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "0630",
+            "end": "0200"
+          },
+          {
+            "day": 5,
+            "start": "0630",
+            "end": "0300"
+          },
+          {
+            "day": 6,
+            "start": "0700",
+            "end": "0300"
+          },
+          {
+            "day": 0,
+            "start": "0700",
+            "end": "0200"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"
+      },
+      {
+        "id": "osm-node-902322516",
+        "name": "Encanto",
+        "categories": [
+          {
+            "title": "Mexican"
+          }
+        ],
+        "is_closed": false,
+        "location": {
+          "address1": "2121 Hillhurst Avenue"
+        },
+        "coordinates": {
+          "latitude": 34.1106324,
+          "longitude": -118.2876573
+        },
+        "hours": [
+          {
+            "day": 2,
+            "start": "0400",
+            "end": "2200"
+          },
+          {
+            "day": 3,
+            "start": "0400",
+            "end": "2200"
+          },
+          {
+            "day": 4,
+            "start": "0400",
+            "end": "2200"
+          },
+          {
+            "day": 5,
+            "start": "1600",
+            "end": "2230"
+          },
+          {
+            "day": 6,
+            "start": "1600",
+            "end": "2230"
+          },
+          {
+            "day": 0,
+            "start": "1130",
+            "end": "2130"
+          }
+        ],
+        "city": "Los Angeles",
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60"
+      }
+    ]
+  }
+}

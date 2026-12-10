@@ -1,6 +1,7 @@
 // dbOperations.js
 import { auth, db } from "./firebase";
 import { doc, setDoc, collection } from "firebase/firestore";
+import { Alert } from "react-native";
 
 const addLikedRestaurant = async (restData) => {
   const userId = auth.currentUser?.uid; // get the current user's ID
@@ -16,7 +17,20 @@ const addLikedRestaurant = async (restData) => {
     userId,
     "likedRestaurants"
   );
-  await setDoc(doc(likedRestaurantsRef), restData);
+  // LikedScreen's "View on Map" reads top-level latitude/longitude, but
+  // restaurant objects carry them nested under `coordinates`. Flatten them
+  // here so a liked restaurant always opens on the map.
+  const { coordinates, ...rest } = restData || {};
+  const toSave = {
+    ...rest,
+    ...(coordinates
+      ? {
+          latitude: coordinates.latitude,
+          longitude: coordinates.longitude,
+        }
+      : {}),
+  };
+  await setDoc(doc(likedRestaurantsRef), toSave);
 };
 const addUserToFirestore = async (email, password) => {
   try {

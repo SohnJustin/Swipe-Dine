@@ -6,7 +6,7 @@ import { addLikedRestaurant } from "../../firebase/dbOperations";
 import {
   fetchAndFilterRestaurantsByTime,
   getRestaurantFromYelp,
-} from "../components/getRestaurantfromYelp";
+} from "../components/restaurantProvider";
 import { fetchLocation } from "../components/fetchLocation";
 import { useTime } from "../components/timeContext";
 
@@ -78,13 +78,27 @@ const HomeScreen = () => {
       <Image source={{ uri: restaurant.image_url }} style={styles.image} />
       <View style={styles.textWrapper}>
         <Text style={styles.text}>{restaurant.name}</Text>
+        {typeof restaurant.rating === "number" && (
+          <Text style={styles.subtitle}>
+            Rating: {restaurant.rating}
+            {typeof restaurant.review_count === "number"
+              ? ` (${restaurant.review_count} reviews)`
+              : ""}
+          </Text>
+        )}
+        {restaurant.price ? (
+          <Text style={styles.subtitle}>Price: {restaurant.price}</Text>
+        ) : null}
         <Text style={styles.subtitle}>
-          Rating: {restaurant.rating} ({restaurant.reviews} reviews)
+          Categories:{" "}
+          {(restaurant.categories || [{ title: "Restaurant" }])
+            .map((c) => (typeof c === "string" ? c : c.title))
+            .join(", ")}
         </Text>
-        <Text style={styles.subtitle}>Price: {restaurant.price}</Text>
-        <Text style={styles.subtitle}>
-          Categories: {restaurant.categories.map((c) => c.title).join(", ")}
-        </Text>
+        {restaurant.location?.address1 ? (
+          <Text style={styles.subtitle}>{restaurant.location.address1}</Text>
+        ) : null}
+        <Text style={styles.photoNote}>Photo is illustrative</Text>
       </View>
     </View>
   );
@@ -163,6 +177,11 @@ export const styles = StyleSheet.create({
     color: "white",
     fontSize: 16,
     fontWeight: "bold",
+  },
+  photoNote: {
+    color: "#dddddd",
+    fontSize: 12,
+    fontStyle: "italic",
   },
   safeArea: {
     flex: 1,
